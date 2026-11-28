@@ -16,9 +16,7 @@
       --text: #161614;
       --text-body: #575651;
       --text-muted: #8c8b85;
-      --accent: #a3e635;
       --accent-dark: #161614;
-      --status-green: #22c55e;
     }
 
     *, *::before, *::after {
@@ -69,34 +67,6 @@
       gap: 24px;
     }
 
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none;
-      color: var(--text);
-      font-weight: 600;
-      font-size: 16px;
-      letter-spacing: -0.02em;
-    }
-
-    .brand-mark {
-      width: 24px;
-      height: 24px;
-      border-radius: 6px;
-      background-color: var(--accent);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-
-    .brand-mark svg {
-      width: 14px;
-      height: 14px;
-      display: block;
-    }
-
     .nav-links {
       display: flex;
       align-items: center;
@@ -119,18 +89,6 @@
       display: flex;
       align-items: center;
       gap: 20px;
-    }
-
-    .action-link {
-      text-decoration: none;
-      color: #4c4b47;
-      font-size: 13.5px;
-      font-weight: 500;
-      transition: color 0.15s ease;
-    }
-
-    .action-link:hover {
-      color: var(--text);
     }
 
     .action-btn {
@@ -226,22 +184,23 @@
       padding: 0;
       display: flex;
       flex-direction: column;
-      gap: 18px;
+      gap: 20px;
     }
 
     .workaround-item {
-      font-size: 15px;
-      line-height: 1.7;
+      font-size: 16px;
+      line-height: 1.72;
       color: var(--text-body);
     }
 
     .workaround-title {
       font-family: 'Newsreader', Georgia, serif;
-      font-size: 1.08rem;
-      font-weight: 500;
+      font-size: 1.15rem;
+      font-weight: 400;
       color: var(--text);
       text-decoration: none;
-      border-bottom: 1px solid transparent;
+      border-bottom: 1px solid #d9d8d2;
+      padding-bottom: 1px;
     }
 
     .workaround-title:hover {
@@ -250,14 +209,14 @@
 
     .workaround-sub {
       display: block;
-      margin-top: 2px;
-      font-size: 14.5px;
+      margin-top: 4px;
+      font-size: 15.5px;
       color: var(--text-body);
     }
 
     .signature {
-      margin-top: 38px;
-      font-size: 14.5px;
+      margin-top: 40px;
+      font-size: 15px;
       line-height: 1.65;
       color: var(--text-body);
     }
@@ -285,7 +244,7 @@
       font-size: 13.5px;
       line-height: 1.65;
       color: var(--text-body);
-      margin: 14px 0 18px;
+      margin: 0 0 18px;
       max-width: 260px;
     }
 
@@ -425,7 +384,7 @@
         padding: 0 20px;
       }
       .nav-links {
-        display: none;
+        gap: 16px;
       }
       main {
         padding: 64px 20px 76px;
@@ -459,18 +418,6 @@
 <body>
   <div class="page-frame">
     <header class="site-header">
-      <a class="brand" href="#inicio">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 16 16" fill="none" stroke="#141413" stroke-width="2" stroke-linecap="round">
-            <line x1="8" y1="2.5" x2="8" y2="13.5"/>
-            <line x1="2.5" y1="8" x2="13.5" y2="8"/>
-            <line x1="4.1" y1="4.1" x2="11.9" y2="11.9"/>
-            <line x1="11.9" y1="4.1" x2="4.1" y2="11.9"/>
-          </svg>
-        </span>
-        <span>davvidmh</span>
-      </a>
-
       <nav class="nav-links" aria-label="Navegación principal">
         <a href="#vm">VM</a>
         <a href="#windows">Windows</a>
@@ -479,7 +426,6 @@
       </nav>
 
       <div class="header-actions">
-        <a class="action-link" href="https://davvidmhcv.web.app" target="_blank" rel="noopener">CV</a>
         <a class="action-btn" href="https://github.com/davvidmh" target="_blank" rel="noopener">GitHub</a>
       </div>
     </header>
@@ -501,7 +447,7 @@
           <li class="workaround-item" id="vm">
             <a class="workaround-title" href="https://github.com/davvidmh/vm-workarounds" target="_blank" rel="noopener">VM Workarounds</a>
             <span class="workaround-sub">
-              Apuntes de <a href="https://github.com/davvidmh/vm-workarounds/blob/main/kali-vmware/README.md" target="_blank" rel="noopener">Kali Linux en VMware</a>: cursor invisible con <code>SWcursor</code>, carpeta compartida desconectada (<code>Compartido</code>) y ProxyChains con Tor.
+              Apuntes de <a href="https://github.com/davvidmh/vm-workarounds/blob/main/kali-vmware/README.md" target="_blank" rel="noopener">Kali Linux en VMware</a>: cursor invisible con SWcursor, carpeta compartida desconectada (Compartido) y ProxyChains con Tor.
             </span>
           </li>
 
@@ -531,7 +477,7 @@
           </li>
         </ul>
 
-        <p>Si buscas mi CV completo, lo tengo en <a href="https://davvidmhcv.web.app" target="_blank" rel="noopener">davvidmhcv.web.app</a>. Gracias por pasar por aquí.</p>
+        <p>Gracias por pasar por aquí.</p>
 
         <div class="signature">
           <strong>David Mendoza Hernández</strong>
@@ -543,17 +489,6 @@
     <footer class="site-footer">
       <div class="footer-grid">
         <div class="footer-brand-col">
-          <a class="brand" href="#inicio">
-            <span class="brand-mark" aria-hidden="true">
-              <svg viewBox="0 0 16 16" fill="none" stroke="#141413" stroke-width="2" stroke-linecap="round">
-                <line x1="8" y1="2.5" x2="8" y2="13.5"/>
-                <line x1="2.5" y1="8" x2="13.5" y2="8"/>
-                <line x1="4.1" y1="4.1" x2="11.9" y2="11.9"/>
-                <line x1="11.9" y1="4.1" x2="4.1" y2="11.9"/>
-              </svg>
-            </span>
-            <span>davvidmh</span>
-          </a>
           <p class="footer-bio">Apuntes breves y workarounds reales de mis equipos, máquinas virtuales y entornos en la nube.</p>
           <div class="footer-socials">
             <a href="https://github.com/davvidmh" target="_blank" rel="noopener" aria-label="GitHub">
@@ -591,7 +526,6 @@
             <li><a href="https://github.com/davvidmh/vm-workarounds/blob/main/kali-vmware/README.md" target="_blank" rel="noopener">Kali en VMware</a></li>
             <li><a href="https://github.com/davvidmh/cloud-workarounds/blob/main/oracle-ssh-recovery-guide/README.md" target="_blank" rel="noopener">SSH en Oracle OCI</a></li>
             <li><a href="https://github.com/davvidmh/developer-workarounds/tree/main/java-one-way-hash-demo" target="_blank" rel="noopener">Java SHA-256</a></li>
-            <li><a href="https://davvidmhcv.web.app" target="_blank" rel="noopener">CV</a></li>
           </ul>
         </div>
       </div>
@@ -608,7 +542,6 @@
       <div class="footer-bottom">
         <span>© 2026 David Mendoza Hernández.</span>
         <div class="footer-bottom-links">
-          <a href="https://davvidmhcv.web.app" target="_blank" rel="noopener">CV</a>
           <a class="primary" href="https://github.com/davvidmh" target="_blank" rel="noopener">Ver GitHub →</a>
         </div>
       </div>
