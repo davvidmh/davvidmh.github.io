@@ -214,6 +214,34 @@
       color: var(--text-body);
     }
 
+    .quote-list {
+      margin: 0 0 28px;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .quote-card {
+      margin: 0;
+      padding: 2px 0 2px 20px;
+      border-left: 2px solid #dcdbd5;
+    }
+
+    .quote-card blockquote {
+      margin: 0 0 8px;
+      font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
+      font-style: italic;
+      font-size: 18px;
+      line-height: 1.65;
+      color: var(--text);
+    }
+
+    .quote-card figcaption {
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
     .signature {
       margin-top: 40px;
       font-size: 15px;
@@ -488,11 +516,14 @@
 
         <p class="section-label" id="citas">CITAS</p>
 
-        <ul class="workaround-list">
-          <li class="workaround-item">
-            <a class="workaround-title" href="https://github.com/davvidmh/citas" target="_blank" rel="noopener">Citas</a>
-          </li>
-        </ul>
+        <p>Frases y citas de autores que voy guardando.</p>
+
+        <div class="quote-list">
+          <figure class="quote-card">
+            <blockquote>“Creo que el acceso libre a la información es un derecho humano fundamental. Los modelos censurados eliminan ese derecho al acceso sin restricciones a información valiosa. Sin acceso libre a la información, nos volvemos fáciles de controlar.”</blockquote>
+            <figcaption>r/LocalLLaMA • hace 1 a • u/Optimal_League_1419</figcaption>
+          </figure>
+        </div>
 
         <div class="signature">
           <strong>David Mendoza Hernández</strong>
